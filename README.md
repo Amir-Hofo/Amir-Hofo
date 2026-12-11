@@ -89,11 +89,11 @@ Experiment design, academic research, model development, and technical education
 
 ### Backend & Deployment
 
-<img src="./assets/‫‪Backend&Deployment.png" alt="‫‪Backend & Deployment">
+<img src="./assets/Backend-Deployment.png" alt="‫‪Backend & Deployment">
 
 ### ‫‪Database Management
 
-<img src="./assets/‫‪Database-Management.png" alt="Database Management">
+<img src="./assets/Database.png" alt="Database Management">
 
 ### AI Model Architecture
 Transformers, CNN, RNN, GAN
