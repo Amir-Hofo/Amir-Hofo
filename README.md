@@ -345,6 +345,46 @@ The work reflects my interest in applying deep learning to biomedical signal ana
 
 ---
 
+## LICENSES & CERTIFICATIONS
+
+### Artificial Intelligence Product Management (Dec 2025)
+
+Be5t Educational Network & Farabi Park, University of Tehran
+
+[View Certificate](./certificates/Artificial%20Intelligence%20Product%20Management.jpg)
+
+### EEG Signal Processing (Nov 2024)
+
+National Brain Mapping Laboratory (NBML)
+
+[View Certificate](./certificates/EEG%20Workshop%20Certificate.png)
+
+### Trustworthiness in Deep Learning (Sep 2024)
+
+Sharif University of Technology
+
+[View Certificate](./certificates/Trustworthiness%20in%20Deep%20Learning.jpg)
+
+### Introduction to Deep and Machine Learning (Aug 2024)
+
+Sharif University of Technology
+
+[View Certificate](./certificates/Introduction%20to%20Deep%20and%20Machine%20Learning.jpg)
+
+### Deep Catalist (Advanced Deep Learning)
+
+Howsam Artificial Intelligence Academy
+
+[View Certificate](./certificates/Howsam.jpg)
+
+### Comprehensive Deep Learning 2022
+
+Howsam Artificial Intelligence Academy
+
+[View Certificate](./certificates/Howsam.jpg)
+
+---
+
 ## GitHub Statistics
 
 <div align="center">
