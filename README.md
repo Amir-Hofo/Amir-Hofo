@@ -17,9 +17,6 @@ Building practical AI systems through research, engineering, and open-source dev
 <a href="https://hub.docker.com/u/amirhofo">
   <img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub">
 </a>
-<a href="https://www.kaggle.com/amirhofo">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle">
-</a>
 <a href="mailto:amirhofotech@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
@@ -34,9 +31,12 @@ Building practical AI systems through research, engineering, and open-source dev
 
 ## About
 
-I am an AI Engineer working across applied machine learning, deep learning, and AI system development. My interests span language technologies, computer vision, biomedical signal processing, and the engineering required to turn AI models into practical applications.
-
-I enjoy combining research-oriented problem solving with hands-on implementation, building end-to-end solutions, and contributing to open-source projects.
+- AI Engineer & Deep Learning Specialist
+- M.Sc. in Signal Processing
+- Experienced in collaborating with enterprise, industrial, and healthcare organizations, as well as conducting workshops and university-level teaching
+- Designing and developing AI-powered and deep learning models
+- Hands-on experience in signal processing, computer vision, medical data, and natural language processing
+- Developing intelligent chatbots, RAG-based systems, intelligent automation solutions, and speech processing systems, including ASR and speaker diarization
 
 ## Areas of Expertise
 
@@ -79,23 +79,31 @@ Experiment design, academic research, model development, and technical education
 
 <div align="center">
 
-### Languages & Core Tools
+### ‫‪Machine Learning
 
-<img src="https://skillicons.dev/icons?i=python,cpp,matlab,git,linux,docker" alt="Languages and Tools">
+<img src="./assets/‫‪Machine-Learning.png" alt="‫‪Machine Learning">
 
-### AI & Machine Learning
+### Deep Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="AI and Machine Learning">
+<img src="./assets/Deep-Learning.png" alt="Deep Learning">
 
-### Backend & Data
+### Backend & Deployment
 
-<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,redis" alt="Backend and Data">
+<img src="./assets/‫‪Backend&Deployment.png" alt="‫‪Backend & Deployment">
+
+### ‫‪Database Management
+
+<img src="./assets/‫‪Database-Management.png" alt="Database Management">
+
+### AI Model Architecture
+Transformers, CNN, RNN, GAN
+
+### Core Competencies
+Problem Solving, 
+Agile Collaboration, 
+Research & Development, Continuous Learning
 
 </div>
-
-Additional tools and frameworks:
-
-`Transformers` · `LangChain` · `Qdrant` · `Celery` · `RabbitMQ` · `NumPy` · `Pandas` · `Matplotlib` · `Streamlit`
 
 ---
 
@@ -357,21 +365,4 @@ The work reflects my interest in applying deep learning to biomedical signal ana
 
 </div>
 
----
 
-<div align="center">
-
-### Thanks for visiting!
-
-Interested in AI Engineering, Deep Learning, research, or open-source collaboration?
-
-Feel free to connect.
-
-<a href="https://www.linkedin.com/in/amir-hossein-fouladi">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn">
-</a>
-<a href="mailto:amirhofotech@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-</div>
